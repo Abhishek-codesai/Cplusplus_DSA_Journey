@@ -5,7 +5,7 @@ Mastering Data Structures and Algorithms in C++ 🚀 | Playlist Progress & LeetC
 ---
 
 ## 📌 Repository Overview
-This repository serves as a structured log of my journey through the **Apna College C++ DSA Series (134 Videos)**. It tracks my daily progress, conceptual code implementations, dry-runs, and optimal problem-solving solutions on LeetCode.
+This repository serves as a structured log of my journey through the **Apna College SIGMAX Batch**. It tracks my daily progress, conceptual code implementations, dry-runs, and optimal problem-solving solutions on LeetCode.
 
 ## 📂 Repository Architecture
 
